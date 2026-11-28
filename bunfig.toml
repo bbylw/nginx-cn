@@ -1,2 +1,8 @@
+# Enable low-memory GC mode (reduces peak RSS)
+smol = true
+
 [install]
 registry = "https://registry.npmjs.org"
+lockfile = true
+auto = "disable"
+
