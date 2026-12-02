@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const EXTERNAL_RESOURCES = [
   { label: "官方文档", href: "https://nginx.org/en/docs/" },

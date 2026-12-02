@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { MODULE_COUNT, DIRECTIVE_COUNT } from "../data/site-stats";
 import CopyAction from "../components/CopyAction";
 import NginxCode, { renderCodeLine } from "../components/NginxCode";

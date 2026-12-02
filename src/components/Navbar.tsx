@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router";
 import { IconArrowUpRight, IconGithub, IconX } from "./Icons";
 import { MODULE_COUNT } from "../data/site-stats";
 

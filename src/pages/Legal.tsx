@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { IconFileText } from "../components/Icons";
 
 export default function Legal() {

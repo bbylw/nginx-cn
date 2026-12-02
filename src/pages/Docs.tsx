@@ -1,5 +1,5 @@
 import { useId, useMemo, useState } from "react";
-import { Link, NavLink, useParams, Navigate } from "react-router-dom";
+import { Link, NavLink, useParams, Navigate } from "react-router";
 import { DOCS, GROUPS, type DocSection } from "../data/handbook";
 import { MODULE_COUNT } from "../data/site-stats";
 import { useMedia } from "../hooks/useMedia";

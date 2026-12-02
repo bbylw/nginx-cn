@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { IconCompass } from "../components/Icons";
 import NginxCode from "../components/NginxCode";
 

@@ -1,5 +1,5 @@
 import { useId, useMemo, useState } from "react";
-import { Link, useParams, Navigate } from "react-router-dom";
+import { Link, useParams, Navigate } from "react-router";
 import { MODULE_GROUPS, MODULES, MODULE_MAP, type ModuleGroup } from "../data/modules";
 import { MODULE_EXAMPLES, OFFICIAL_EXAMPLE_MODULES } from "../data/module-examples";
 import { useMedia } from "../hooks/useMedia";

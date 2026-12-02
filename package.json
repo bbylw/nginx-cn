@@ -3,33 +3,30 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "description": "基于 NGINX 官方 README 的中文落地页与文档站 · Nimbus + Bun",
+  "description": "基于 NGINX 官方 README 的中文落地页与文档站 · React + Vite + pnpm",
   "engines": {
-    "bun": ">=1.4.5"
+    "node": ">=22.22.0",
+    "pnpm": ">=12.0.0"
   },
   "scripts": {
-    "dev": "bun --bun vite",
+    "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "start": "bun run dist-server.js",
+    "start": "node dist-server.js",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@nimbus-ds/components": "^5.68.0",
-    "@nimbus-ds/icons": "^1.28.0",
-    "@nimbus-ds/styles": "^9.74.0",
-    "@nimbus-ds/tokens": "^9.8.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-router-dom": "^7.0.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^6.0.0",
-    "typescript": "6.0.3",
-    "vite": "^8.0.0"
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "pnpm@12.25.1"
 }
